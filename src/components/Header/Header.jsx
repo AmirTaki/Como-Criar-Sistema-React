@@ -1,9 +1,8 @@
-import "./Navbar.css"
-import logo from "../assets/logo.svg"
-const Navbar = () => {
+
+const Header = () => {
     return(
         <nav>
-            <img src={logo} alt="" />
+    
             <ul>
                 <li>Home</li>
                 <li>Program</li>
@@ -16,4 +15,4 @@ const Navbar = () => {
     )
 }
 
-export default Navbar;
+export default Header;
