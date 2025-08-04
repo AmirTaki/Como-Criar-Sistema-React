@@ -20,6 +20,10 @@ export const Logo = styled.div`
 `
 
 export const Menu = styled.div`
-
+    ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;  
+    }
 `
 
