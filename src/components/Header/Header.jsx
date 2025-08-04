@@ -1,7 +1,8 @@
+import { Container } from "./styles";
 
 const Header = () => {
     return(
-        <>
+        <Container>
             <Logo>
                 <img src="" alt="" />
             </Logo>
@@ -10,8 +11,7 @@ const Header = () => {
                     <li><span>Cadastro/Login</span></li>
                 </ul>
             </Menu>
-        </>
-     
+        </Container>
     )
 }
 
