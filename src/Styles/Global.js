@@ -21,4 +21,8 @@ export default createGlobalStyle`
         font-weight: 400   
     }
     ul{list-style-type:none ;}
+    a{
+      text-decoration: none;  
+    }
+    
 `   
