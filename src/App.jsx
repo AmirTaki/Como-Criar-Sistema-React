@@ -8,9 +8,9 @@ function App() {
 
   return (
     <>
-      <Global />  
       <Header />
       <Banner />
+      <Global />  
     </>
   )
 }
