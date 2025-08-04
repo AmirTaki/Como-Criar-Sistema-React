@@ -30,6 +30,10 @@ export const Menu = styled.div`
         border: 1px solid var(--gray);
         border-radius:  10px;
         padding: 10px;
+        span {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
     }
 `
 

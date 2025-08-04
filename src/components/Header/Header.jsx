@@ -10,9 +10,6 @@ const Header = () => {
             <Menu>
                 <ul>
                     <li><span>Cadastro/Login</span></li>
-                    <li><span>Cadastro/Login</span></li>
-                    <li><span>Cadastro/Login</span></li>
-                    <li><span>Cadastro/Login</span></li>
                 </ul>
             </Menu>
         </Container>
