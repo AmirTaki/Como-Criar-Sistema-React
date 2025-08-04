@@ -21,6 +21,12 @@ export const Text = styled.div`
     width: 55%;
     position: relative;
     z-index: 1;
+    h2 {
+        color:var(--white);
+        font-size: 62px;
+        font-weight: 600;
+        margin-bottom: 35px; 
+    }
 
 `
 
