@@ -13,7 +13,10 @@ export const Container = styled.div`
 export const Logo = styled.div`
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: center;   
+    img{
+        width : 300px;       
+    }
 `
 
 export const Menu = styled.div`
