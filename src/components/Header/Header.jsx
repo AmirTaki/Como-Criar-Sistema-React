@@ -1,5 +1,4 @@
-import { Container } from "./styles";
-
+import { Container, Logo, Menu } from "./styles";
 const Header = () => {
     return(
         <Container>
