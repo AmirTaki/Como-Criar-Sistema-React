@@ -1,9 +1,4 @@
-const Banner = () => {
-    return(
-        <>
-            Banner
-        </>
-    )
-}
+import styled from "styled-components";
 
-export default Banner;
+export const Container = styled.div`
+`
