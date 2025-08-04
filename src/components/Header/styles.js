@@ -34,6 +34,10 @@ export const Menu = styled.div`
             font-size: 1.2rem;
             font-weight: 300;
         }
+        &:hover {
+            background-color: var(--gray);
+            cursor: pointer;;
+        }
     }
 `
 
