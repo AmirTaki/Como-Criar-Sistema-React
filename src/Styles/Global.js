@@ -20,4 +20,5 @@ export default createGlobalStyle`
         font-size: 1.2rem;
         font-weight: 400   
     }
+    ul{list-style-type:none ;}
 `   
