@@ -11,7 +11,9 @@ export const Container = styled.div`
 
 `
 export const Logo = styled.div`
-
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 `
 
 export const Menu = styled.div`
