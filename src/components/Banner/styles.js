@@ -32,6 +32,14 @@ export const Text = styled.div`
         margin-bottom: 25px;
         
     }
+    span {
+        background-color: var(--blue);
+        border: 0;
+        color:var(--white);
+        font-size: 14px;
+        font-weight: 600;
+        padding: 12px 120px;   
+    }
 
 `
 
