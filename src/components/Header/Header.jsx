@@ -6,7 +6,7 @@ const Header = () => {
             <Global />
         
             <ul>
-                <li>Home</li>
+                <li style={{backgroundColor:"var(--blue)"}}>Home</li>
                 <li>Program</li>
                 <li>About us</li>
                 <li>Campus</li>
