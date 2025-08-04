@@ -25,5 +25,11 @@ export const Menu = styled.div`
         justify-content: center;
         align-items: center;  
     }
+        
+    li {
+        border: 1px solid var(--gray);
+        border-radius:  10px;
+        padding: 10px;
+    }
 `
 
