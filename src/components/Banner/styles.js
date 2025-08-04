@@ -43,3 +43,7 @@ export const Text = styled.div`
         cursor: pointer;
     }
 `
+
+
+// https://www.youtube.com/watch?v=88mhROBDbY4&list=PL4cEBzKaz8iDY2W-hBplCUcrmo2GBYl0s
+// https://github.com/WorksideOficial/imobiexpress-web/blob/main/src/components/Banner/styles.js
