@@ -19,13 +19,18 @@ export const Container = styled.div`
     }
 `
 export const Text = styled.div`
-    width: 100%;
+    width: 50%;
     z-index: 1;
     h2{
         color:var(--white);
         font-size: 62px;
-        font-weight: 600;
+        font-weight: 700;
         margin-bottom: 35px; 
+    }
+    p {
+        color: var(--white);
+        margin-bottom: 25px;
+        
     }
 
 `
