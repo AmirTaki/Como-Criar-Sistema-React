@@ -1,8 +1,10 @@
+import Global from "../../Styles/Global";
 
 const Header = () => {
     return(
         <nav>
-    
+            <Global />
+        
             <ul>
                 <li>Home</li>
                 <li>Program</li>
