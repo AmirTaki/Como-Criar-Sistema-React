@@ -7,5 +7,11 @@ export default createGlobalStyle`
         padding: 0;
         box-sizing: border-box;
     }
-
+    :root {
+        --primary:#F7F9FC;
+        --secondary: #15181C;
+        --gray: #D9D9D9;
+        --blue: #4766FF;
+        --white: #FFF;
+    }
 ` 
