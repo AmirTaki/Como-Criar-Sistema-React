@@ -15,6 +15,14 @@ const Footer = () => {
                     <li><span><FaWhatsapp size = {32} /></span></li>
                 </ul>
             </Item>
+            <Item>
+                <h3></h3>
+                <ul>
+                    <li><span><FaFacebook  size = {32}/></span></li>
+                    <li><span><FaInstagram size = {32}/></span></li>
+                    <li><span><FaWhatsapp size = {32} /></span></li>
+                </ul>
+            </Item>
         </Container>
     )
 
