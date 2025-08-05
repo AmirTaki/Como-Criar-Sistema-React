@@ -1,8 +1,6 @@
-const Card = () => {
-    return(
-        <>
-        </>
-    )
-}
+import styled from "styled-components";
 
-export default Card
+export const Container = styled.div`
+
+
+`
