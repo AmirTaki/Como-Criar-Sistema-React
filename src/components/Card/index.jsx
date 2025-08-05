@@ -10,6 +10,7 @@ const Card = () => {
                 <Title>Apartamento</Title>
                 <Intens>
                     <span></span>
+                    <span>R$ 2.400,00 / mes</span>
                 </Intens>
             </Description>
         </Container>
