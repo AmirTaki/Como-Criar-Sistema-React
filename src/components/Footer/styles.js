@@ -20,6 +20,10 @@ export const Item = styled.div`
             padding: 12px 0 ;
         }
     }
+    nav {
+        display: flex;
+        margin-top: 15px ;
+    }
 `
 export const Copy = styled.div`
 `
