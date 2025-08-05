@@ -1,13 +1,13 @@
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { Container, Item } from "./styles";
 
-
+import LogoImg from "../../assets/logo.png"
 
 const Footer = () => {
     return (
         <Container>
             <Item>
-                <img src="" alt="" />
+                <img src={LogoImg} alt="" />
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quaerat officiis perspiciatis, </p>
                 <ul>
                     <li><span><FaFacebook  size = {32}/></span></li>
