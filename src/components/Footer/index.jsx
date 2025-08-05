@@ -9,11 +9,11 @@ const Footer = () => {
             <Item>
                 <img src="" alt="" />
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quaerat officiis perspiciatis, </p>
-                <nav>
-                    <li><span><FaFacebook /></span></li>
-                    <li><span><FaInstagram /></span></li>
-                    <li><span><FaWhatsapp /></span></li>
-                </nav>
+                <ul>
+                    <li><span><FaFacebook  size = {32}/></span></li>
+                    <li><span><FaInstagram size = {32}/></span></li>
+                    <li><span><FaWhatsapp size = {32} /></span></li>
+                </ul>
             </Item>
         </Container>
     )
