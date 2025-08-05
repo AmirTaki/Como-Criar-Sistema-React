@@ -1,5 +1,4 @@
-import { Container, Description, Img } from "./styles"
-
+import { Container, Description, Img, Intens } from "./styles"
 
 const Card = () => {
     return(
@@ -8,7 +7,10 @@ const Card = () => {
                 <img src="" alt="" />
             </Img>
             <Description>
-                
+                <Title>Apartamento</Title>
+                <Intens>
+                    <span></span>
+                </Intens>
             </Description>
         </Container>
     )
