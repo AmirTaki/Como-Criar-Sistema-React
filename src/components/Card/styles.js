@@ -8,7 +8,12 @@ export const Container = styled.div`
 
 `
 export const  Img =  styled.div`
-
+    width: 100%;
+        
+    img{
+        width: 100%;
+        height: auto;
+    }
 
 `
 
