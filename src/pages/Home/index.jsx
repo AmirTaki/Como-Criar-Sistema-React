@@ -1,6 +1,7 @@
+import Card from "../../components/Card"
 import { Header, Wrapper } from "./styles"
 
-
+    
 const Home = () => {
     return(
         <>
@@ -8,7 +9,7 @@ const Home = () => {
                 <h2>Find the property of your</h2>
             </Header>
             <Wrapper>
-                <h2>Cards</h2>
+                <Card />
             </Wrapper>
         </>
     )
