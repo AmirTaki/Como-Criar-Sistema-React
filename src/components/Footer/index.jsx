@@ -1,3 +1,4 @@
+import { FaFacebook } from "react-icons/fa";
 import { Container, Item } from "./styles";
 
 
@@ -8,7 +9,9 @@ const Footer = () => {
                 <img src="" alt="" />
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quaerat officiis perspiciatis, </p>
                 <nav>
-                    <li><span></span></li>
+                    <li><span><FaFacebook /></span></li>
+                    <li><span><FaFacebook /></span></li>
+                    <li><span><FaFacebook /></span></li>
                 </nav>
             </Item>
         </Container>
