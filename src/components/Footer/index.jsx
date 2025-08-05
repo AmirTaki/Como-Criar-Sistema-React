@@ -5,41 +5,51 @@ import LogoImg from "../../assets/logo.png"
 
 const Footer = () => {
     return (
-        <Container>
-            <Item>
-                <img src={LogoImg} alt="" />
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quaerat officiis perspiciatis, </p>
-                <nav>
-                    <li><span><FaFacebook  size = {32}/></span></li>
-                    <li><span><FaInstagram size = {32}/></span></li>
-                    <li><span><FaWhatsapp size = {32} /></span></li>
-                </nav>
-            </Item>
-            <Item>
-                <h3>Our Services</h3>
+        <>
+            <Container>
+                <Item>
+                    <img src={LogoImg} alt="" />
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quaerat officiis , </p>
+                    <nav>
+                        <li><span><FaFacebook  size = {32}/></span></li>
+                        <li><span><FaInstagram size = {32}/></span></li>
+                        <li><span><FaWhatsapp size = {32} /></span></li>
+                    </nav>
+                </Item>
+                <Item>
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><span>Comprar</span></li>
+                        <li><span>Alugar</span></li>
+                        <li><span>Vender</span></li>
+                    </ul>
+                </Item>
+                <Item>
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li><span>Comprar</span></li>
+                        <li><span>Alugar</span></li>
+                        <li><span>Vender</span></li>
+                    </ul>
+                </Item>
+                <Item>
+                    <h3>Contact info</h3>
+                    <ul>
+                        <li><span>Comprar</span></li>
+                        <li><span>Alugar</span></li>
+                        <li><span>Vender</span></li>
+                    </ul>
+                </Item>
+            </Container>
+            <Copy>
+                <p></p>
                 <ul>
-                    <li><span>Comprar</span></li>
-                    <li><span>Alugar</span></li>
-                    <li><span>Vender</span></li>
+                    <li><span></span></li>
+                    <li><span></span></li>
+                    <li><span></span></li>
                 </ul>
-            </Item>
-            <Item>
-                <h3>Useful Links</h3>
-                <ul>
-                    <li><span>Comprar</span></li>
-                    <li><span>Alugar</span></li>
-                    <li><span>Vender</span></li>
-                </ul>
-            </Item>
-            <Item>
-                <h3>Contact info</h3>
-                <ul>
-                    <li><span>Comprar</span></li>
-                    <li><span>Alugar</span></li>
-                    <li><span>Vender</span></li>
-                </ul>
-            </Item>
-        </Container>
+            </Copy>
+        </>
     )
 
 }
