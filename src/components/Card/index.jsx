@@ -1,4 +1,4 @@
-import { FaArrowRight, FaMapMarkedAlt } from "react-icons/fa"
+import { FaArrowRight } from "react-icons/fa"
 import { Container, Description, Img, Itens  } from "./styles"
 import { FaMapLocation } from "react-icons/fa6"
 
@@ -17,7 +17,7 @@ const Card = () => {
                     <span>R$ 2.400,00 / mes</span>
                    
                 </Itens>
-                <span>Detalhes <FaArrowRight />  </span>
+                <a href="#"> Detalhes <FaArrowRight /> </a>
             </Description>
         </Container>
     )
