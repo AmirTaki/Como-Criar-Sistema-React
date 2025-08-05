@@ -1,6 +1,11 @@
 import styled from "styled-components";
 
 export const Header = styled.div`
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 25px 150px;
 `
 
-export const Wrapper = styled.div``
+export const Wrapper = styled.div`
+`
