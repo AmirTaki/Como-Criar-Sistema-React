@@ -42,11 +42,11 @@ const Footer = () => {
                 </Item>
             </Container>
             <Copy>
-                <p></p>
+                <p>© Copyright 2022 - Workside Tecnologia All Rights Reserved.</p>
                 <ul>
-                    <li><span></span></li>
-                    <li><span></span></li>
-                    <li><span></span></li>
+                    <li><span>Termos de Uso</span></li>
+                    <li><span>Política de Privacidade</span></li>
+                    <li><span>Política de Cookies</span></li>
                 </ul>
             </Copy>
         </>
