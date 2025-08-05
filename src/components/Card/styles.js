@@ -26,6 +26,11 @@ export const  Description =  styled.div`
         align-items: center;
         color:var(--secondary);
     }
+    h4 {
+        font-size: .8rem;
+        font-weight : 600;
+        margin-bottom : 10px
+    }
 
 
 `
