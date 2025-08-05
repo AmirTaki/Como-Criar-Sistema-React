@@ -5,7 +5,7 @@ import { Header, Wrapper } from "./styles"
 const Home = () => {
     let Cards = []
     for (let i = 0; i < 4;  i++ ){
-        Cards.push(<Card />)
+        Cards.push(<Card key = {i}/>)
     }
     return(
         <>
@@ -13,6 +13,7 @@ const Home = () => {
                 <h2>Find the property of your</h2>
             </Header>
             <Wrapper>
+                {Cards}
             </Wrapper>
         </>
     )
