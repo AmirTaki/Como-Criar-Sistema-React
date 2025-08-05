@@ -1,5 +1,6 @@
 import { FaArrowRight, FaMapMarkedAlt } from "react-icons/fa"
 import { Container, Description, Img, Itens  } from "./styles"
+import { FaMapLocation } from "react-icons/fa6"
 
 
 
@@ -12,7 +13,7 @@ const Card = () => {
             <Description>
                 <h4>Apartamento</h4>
                 <Itens>
-                    <span>  <FaMapMarkedAlt /> Vila Buarque, Sao Paulo</span>
+                    <span>  <FaMapLocation /> Vila Buarque, Sao Paulo</span>
                     <span>R$ 2.400,00 / mes</span>
                    
                 </Itens>
