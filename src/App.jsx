@@ -2,6 +2,7 @@
 import './App.css'
 import Banner from './components/Banner'
 import Header from './components/Header/Header'
+import Home from './pages/Home'
 import Global from './Styles/Global'
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
     <>
       <Header />
       <Banner />
+      <Home />
       <Global />  
     </>
   )
