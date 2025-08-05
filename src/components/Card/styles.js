@@ -13,7 +13,10 @@ export const  Description =  styled.div`
 
 
 `
-export const  Intens =  styled.div`
+export const  Itens =  styled.div`
 
 
+`
+
+export const Title = styled.div`
 `
