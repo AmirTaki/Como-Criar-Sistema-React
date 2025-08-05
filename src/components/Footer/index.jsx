@@ -16,7 +16,23 @@ const Footer = () => {
                 </ul>
             </Item>
             <Item>
-                <h3></h3>
+                <h3>Our Services</h3>
+                <ul>
+                    <li><span>Comprar</span></li>
+                    <li><span>Alugar</span></li>
+                    <li><span>Vender</span></li>
+                </ul>
+            </Item>
+            <Item>
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><span>Comprar</span></li>
+                    <li><span>Alugar</span></li>
+                    <li><span>Vender</span></li>
+                </ul>
+            </Item>
+            <Item>
+                <h3>Contact info</h3>
                 <ul>
                     <li><span>Comprar</span></li>
                     <li><span>Alugar</span></li>
