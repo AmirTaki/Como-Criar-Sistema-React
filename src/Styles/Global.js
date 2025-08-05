@@ -21,7 +21,7 @@ export default createGlobalStyle`
         font-weight: 600   ;
         font-family: "Dosis", sans-serif;
     }
-    ul{list-style-type:none ;}
+    ul, nav{list-style-type:none ;}
     a{
       text-decoration: none;  
     }

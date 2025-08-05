@@ -23,6 +23,12 @@ export const Item = styled.div`
     nav {
         display: flex;
         margin-top: 15px ;
+        
+        li {
+            span {
+            margin-right : 15px;
+            }
+        }
     }
 `
 export const Copy = styled.div`
