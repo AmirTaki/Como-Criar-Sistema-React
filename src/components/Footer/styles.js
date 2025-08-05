@@ -37,6 +37,15 @@ export const Copy = styled.div`
     align-items: center;
     padding: 20px 150px;
     border-top: 1px solid rgba(0, 0, 0, .1);
+    ul {
+        display: flex;
+            align-items: center;
+        li {
+            span{
+                margin-left: 15px;
+            }
+        }
+    }
 `
 // export const Container = styled.div`
 // `
