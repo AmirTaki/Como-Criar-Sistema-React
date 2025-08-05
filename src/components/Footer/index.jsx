@@ -1,5 +1,5 @@
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
-import { Container, Item } from "./styles";
+import { Container, Item, Copy } from "./styles";
 
 import LogoImg from "../../assets/logo.png"
 
