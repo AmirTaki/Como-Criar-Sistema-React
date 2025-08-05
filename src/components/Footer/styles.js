@@ -8,6 +8,18 @@ export const Container = styled.div`
  
 `
 export const Item = styled.div`
+    img{
+        width: 200px;
+
+    }
+    h3{
+        margin-bottom: 10px ;
+    }
+    ul {
+        li{
+            padding: 12px 0 ;
+        }
+    }
 `
 export const Copy = styled.div`
 `
