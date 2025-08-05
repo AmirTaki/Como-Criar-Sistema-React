@@ -8,7 +8,12 @@ export const  Img =  styled.div`
 
 
 `
+
 export const  Description =  styled.div`
+
+
+`
+export const  Intens =  styled.div`
 
 
 `
