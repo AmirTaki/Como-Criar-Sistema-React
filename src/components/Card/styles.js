@@ -27,7 +27,7 @@ export const  Description =  styled.div`
         color:var(--secondary);
     }
     h4 {
-        font-size: .8rem;
+        font-size: .9rem;
         font-weight : 600;
         margin-bottom : 10px
     }
@@ -35,7 +35,13 @@ export const  Description =  styled.div`
 
 `
 export const  Itens =  styled.div`
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
 
+    span{
+        margin-bottom: 10px;
+    }
 
 `
 
