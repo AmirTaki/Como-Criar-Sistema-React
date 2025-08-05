@@ -1,4 +1,7 @@
+import { FaMapMarkedAlt } from "react-icons/fa"
 import { Container, Description, Img, Itens  } from "./styles"
+
+
 
 const Card = () => {
     return(
@@ -9,8 +12,9 @@ const Card = () => {
             <Description>
                 <h4>Apartamento</h4>
                 <Itens>
-                    <span></span>
+                    <span>  <FaMapMarkedAlt /> Vila Buarque, Sao Paulo</span>
                     <span>R$ 2.400,00 / mes</span>
+                   
                 </Itens>
             </Description>
         </Container>
