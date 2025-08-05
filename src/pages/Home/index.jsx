@@ -1,4 +1,4 @@
-import { Header } from "./styles"
+import { Header, Wrapper } from "./styles"
 
 
 const Home = () => {
@@ -7,6 +7,9 @@ const Home = () => {
             <Header>
                 <h2>Find the property of your</h2>
             </Header>
+            <Wrapper>
+                <h2></h2>
+            </Wrapper>
         </>
     )
 }
