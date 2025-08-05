@@ -34,5 +34,3 @@ export const  Itens =  styled.div`
 
 `
 
-export const Title = styled.div`
-`
